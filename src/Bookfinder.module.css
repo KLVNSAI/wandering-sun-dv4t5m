@@ -1,0 +1,50 @@
+
+:global(*){
+    background-color:#F8F3D9 ;
+    padding: none;
+}
+
+:local(#cardgrid){
+display: grid;
+grid-template-columns: repeat(autofill,minmax(220px,1fr));
+gap: 1.5rem;
+padding: 1rem;
+}
+:local(#card):hover{
+padding: .7rem;
+box-shadow: 3px 3px 3px 3px #B9B28A ;
+transition: all 0.4s;
+cursor: pointer;
+}
+
+:local(#card){
+ padding: 10px ;
+margin-right: 1100px;
+ border-radius: 8px;
+ background-color: #F8F3D9;
+ box-shadow: 3px 3px 3px   #B9B28A ;
+}
+
+:local(#finding){
+    margin-left: 3px;
+ color: white;
+ background-color:#504B38;
+ font-weight: bold;
+ font-style: 'Baskerville';
+ padding: 3.5px 10px;
+ border-radius: 3px;
+ border:  none;
+}
+
+:local(#finding):hover{
+ color: white;
+ background-color:#B9B28A;
+ border: none;
+ padding: 3.5px 10px;
+ transition: .5s;
+}
+
+:local(#one){
+    font-size: 120%;
+    font-weight: bold;
+}
